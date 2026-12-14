@@ -40,3 +40,7 @@ print(df)
 #Rename Column
 df.rename(columns={"NT":"Net Tech"},inplace=True)
 print(df)
+
+#Delete Column
+df.drop(columns={"Average"},inplace=True)
+print(df)
