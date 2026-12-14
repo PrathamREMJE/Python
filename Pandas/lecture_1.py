@@ -26,3 +26,17 @@ print(df.dtypes)
 print(df[["Name","Python"]])
 print(df.loc[[0,3]])
 print(df.loc[0:3])
+print(df.loc[0,"Python"])
+
+#Basic Operations on DataFrame
+#Calculate Total Marks
+df["Total"] = df["Python"] + df["DSA"] + df["ADBMS"] + df["NT"]
+print(df)
+
+#Calculate Average Marks
+df["Average"] = df[["Python","DSA","ADBMS","NT"]].mean(axis=1)
+print(df)
+
+#Rename Column
+df.rename(columns={"NT":"Net Tech"},inplace=True)
+print(df)
