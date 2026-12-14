@@ -1,0 +1,10 @@
+# Program to reverse the order of lines
+file = open("sample.txt", "r")
+lines = file.readlines()
+file.close()
+file = open("reversed.txt", "w")
+file.writelines(lines[::-1])
+file.close()
+file = open("reversed.txt", "r")
+print(file.read(), end="")
+file.close()

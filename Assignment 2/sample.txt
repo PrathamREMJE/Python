@@ -1,0 +1,8 @@
+This is sample.txt file.
+This is used for as reference file for programs.
+This is the third line.
+This is the fourth line.
+This is the fifth line.
+
+
+This is appended text from Pratham

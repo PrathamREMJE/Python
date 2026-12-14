@@ -1,0 +1,6 @@
+# Program to use seek()
+file = open("sample.txt", "r")
+file.seek(9)
+content = file.read(5)
+file.close()
+print(content)
