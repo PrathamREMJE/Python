@@ -17,3 +17,15 @@ print(df.shape)
 #Understand cols database and not null types
 print("----------------Columns Info--------------")
 print(df.info())
+
+#Statistical summary about dataframe 
+print("----------------Summary--------------")
+print(df.describe())
+
+#Unique Category 
+print("----------------Unique Category--------------")
+print(df["Category"].unique())
+
+#Unique Category Count
+print("----------------Unique Category Count--------------")
+print(df["Category"].value_counts())
