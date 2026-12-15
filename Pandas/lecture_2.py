@@ -57,3 +57,41 @@ sort_df = df.sort_values(
     ascending=[True,False]
 )
 print(sort_df)
+
+#Handling missing Values and duplicate data
+data = {
+    "Name":["Rohan","Harshita","Chitra","Rohan","Ameya","Chitra"],
+    "Marks":[85,75,74,85,91,74],
+    "Attendance":[72,56,None,85,72,None]
+}
+df2 = pd.DataFrame(data)
+print(df2)
+
+#display missing values
+print("-------------Missing Values-----------")
+print(df2.isnull())
+
+#display total count missing values
+print("-------------Total Missing Values-----------")
+print((df2.isnull()).sum())
+
+#Remove records containing missing values
+print("-------------Remove Records Values-----------")
+clean_df2 = df.dropna()
+print((clean_df2))
+
+#Fill missing values
+print("-------------Fill Missing Values-----------")
+df2["Marks"] = df2["Marks"].fillna(df2["Marks"].mean())
+df2["Attendance"] = df2["Attendance"].fillna(df2["Attendance"].mean())
+print((df2))
+
+#display duplicate records
+print("-------------Duplicate Values-----------")
+print(df2.duplicated())
+
+
+#Remove Duplicated records
+print("-------------Duplicate Values-----------")
+df2 = df2.drop_duplicates(subset="Name")
+print(df2)
