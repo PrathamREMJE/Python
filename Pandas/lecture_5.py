@@ -39,3 +39,15 @@ plt.xlabel("Subject average")
 plt.ylabel("Student average")
 plt.grid(True)
 plt.show()
+
+#Scatter Plot 2
+study_hrs = np.array([1,2,3,4,5,6,7])
+stud_marks = np.array([40,78,56,85,60,96,74])
+plt.scatter(study_hrs,stud_marks,color="green")
+plt.title("Study hours vs Marks")
+plt.xlabel("Study hours")
+plt.ylabel("Marks")
+plt.grid(True)  
+plt.show()
+
+
