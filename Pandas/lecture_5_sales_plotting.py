@@ -25,3 +25,17 @@ plt.xticks(rotation=30)
 plt.grid(True)
 plt.show()
 
+#Pie Chart - Category wise quantity sold
+cat_qty = df.groupby("Category")["Quantity"].sum()
+
+plt.pie(
+    cat_qty,
+    labels=cat_qty.index,
+    autopct="%1.11f%%",
+    startangle=90
+)
+
+plt.title("Category wise quantity sold")
+plt.show()
+
+
